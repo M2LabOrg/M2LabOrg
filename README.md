@@ -2,6 +2,8 @@
 
 Statistics, data science and AI by **Michel d. S. Mesquita, PhD & CStat** (Chartered Statistician, Royal Statistical Society). Independent research and open books at [m2lab.io](https://www.m2lab.io).
 
+<a href="https://rss.org.uk/membership/join-now/chartered-statistician/"><img src="https://www.m2lab.io/statistics/rss_cstat.jpg" width="170" alt="CStat, Chartered Statistician, Royal Statistical Society"></a>
+
 ## 📚 M2Lab Books
 
 Free, open, early-access books: one new chapter a month, live Python in your browser, notebooks on free Colab.
@@ -30,3 +32,5 @@ Get new chapters by email at [m2lab.io/books](https://www.m2lab.io/books).
 ## Elsewhere
 
 [m2lab.io](https://www.m2lab.io) · [Data by Michel (Substack)](https://databymichel.substack.com) · [ORCID](https://orcid.org/0000-0002-4556-5414) · [LinkedIn](https://www.linkedin.com/in/michel-mesquita-phd/)
+
+<sub>M2Lab is my independent, personal initiative, done in my own time. It is not affiliated with, endorsed by or speaking for any employer.</sub>
