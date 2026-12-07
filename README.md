@@ -35,6 +35,11 @@ Free, open, early-access books: one new chapter a month, live Python in your bro
 
 Get new chapters by email at [m2lab.io/books](https://www.m2lab.io/books).
 
+## 🔬 Research software and papers
+
+- **[bspmgp](https://github.com/M2LabOrg/bspmgp)**: R package for Spatial-Block Bagged Predictive Posteriors (SB-BPP), an MCMC-free method for predictive uncertainty in nonstationary, non-Gaussian spatial fields. Base R only. <a href="https://doi.org/10.5281/zenodo.24948044"><img alt="DOI 10.5281/zenodo.24948044" src="https://zenodo.org/badge/DOI/10.5281/zenodo.24948044.svg"></a>
+- **[bsp-mgp-paper](https://github.com/M2LabOrg/bsp-mgp-paper)**: paper sources, C++17 simulation engine, analysis scripts and result files for *Spatial-Block Bagged Predictive Posteriors for Non-Gaussian Environmental Fields* (preprint, December 2026; arXiv link to follow).
+
 ## What I work on
 
 - **Statistics:** Bayesian and frequentist modelling, uncertainty quantification, probabilistic forecasting
