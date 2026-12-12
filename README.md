@@ -35,6 +35,12 @@ Free, open, early-access books: one new chapter a month, live Python in your bro
 
 Get new chapters by email at [m2lab.io/books](https://www.m2lab.io/books).
 
+## 🛠️ M2Lab Studio
+
+**[M2Lab Studio](https://github.com/M2LabOrg/m2lab-studio)** is my open-source agent studio. Drop any file into a folder, and AI agents read it, check it and connect it: engineering drawings, PDFs, spreadsheets, forecasts, receipts and handwritten notes. They link what they find in a knowledge graph and ask you before they act.
+
+<a href="https://www.m2lab.io/video/m2lab-studio-demo.mp4"><img src="assets/m2lab-studio-demo.png" width="560" alt="Watch the M2Lab Studio demo (4 minutes, with captions)"></a>
+
 ## 🔬 Research software and papers
 
 - **[bspmgp](https://github.com/M2LabOrg/bspmgp)**: R package for Spatial-Block Bagged Predictive Posteriors (SB-BPP), an MCMC-free method for predictive uncertainty in nonstationary, non-Gaussian spatial fields. Base R only. <a href="https://doi.org/10.5281/zenodo.24948044"><img alt="DOI 10.5281/zenodo.24948044" src="https://zenodo.org/badge/DOI/10.5281/zenodo.24948044.svg"></a> <a href="https://www.kaggle.com/code/m2laborg/sb-bpp-prediction-intervals-for-spatial-fields"><img alt="Run it on Kaggle" src="https://img.shields.io/badge/Kaggle-Run%20it%20on%20Kaggle-20BEFF.svg"></a>
