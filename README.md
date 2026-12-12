@@ -43,7 +43,7 @@ Get new chapters by email at [m2lab.io/books](https://www.m2lab.io/books).
 ## What I work on
 
 - **Statistics:** Bayesian and frequentist modelling, uncertainty quantification, probabilistic forecasting
-- **Data science and AI:** agent frameworks ([DEVAN](https://github.com/M2LabOrg/devan)), [agent skills](https://github.com/M2LabOrg/agent-skills), LLM evaluation
+- **Data science and AI:** an open-source agent studio ([M2Lab Studio](https://github.com/M2LabOrg/m2lab-studio)), [agent skills](https://github.com/M2LabOrg/agent-skills), LLM evaluation
 - **Geoscience and climate:** WRF and regional climate modelling ([e-WRF](https://github.com/M2LabOrg/e-WRF))
 
 
