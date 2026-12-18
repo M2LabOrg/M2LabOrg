@@ -27,7 +27,7 @@ Free, open, early-access books: one new chapter a month, live Python in your bro
       <a href="https://www.m2lab.io/books/is-it-really-better"><img src="https://raw.githubusercontent.com/M2LabOrg/is-it-really-better/main/assets/cover-thumb.png" width="200" alt="Cover of Is It Really Better?"></a><br>
       <b><a href="https://www.m2lab.io/books/is-it-really-better">Is It Really Better?</a></b><br>
       <sub>Honest statistics for evaluating LLMs and AI agents</sub><br>
-      <sub>Early access: 0 of 12 chapters · <a href="https://www.m2lab.io/books/is-it-really-better">Read</a> · <a href="https://github.com/M2LabOrg/is-it-really-better">Code</a></sub>
+      <sub>Early access: 1 of 12 chapters · <a href="https://www.m2lab.io/books/is-it-really-better/01-take-a-deep-breath/">Read chapter 1</a> · <a href="https://github.com/M2LabOrg/is-it-really-better">Code</a></sub>
     </td>
   </tr>
 </table>
