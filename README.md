@@ -39,7 +39,7 @@ Get new chapters by email at [m2lab.io/books](https://www.m2lab.io/books).
 
 **[M2Lab Studio](https://github.com/M2LabOrg/m2lab-studio)** is my open-source agent studio. Drop any file into a folder, and AI agents read it, check it and connect it: engineering drawings, PDFs, spreadsheets, forecasts, receipts and handwritten notes. They link what they find in a knowledge graph and ask you before they act.
 
-<a href="https://youtu.be/gWjVUtV1UTs"><img src="assets/m2lab-studio-demo.png" width="560" alt="Watch the M2Lab Studio demo (4 minutes, with captions, on YouTube)"></a>
+<a href="https://youtu.be/tYnpy5XgUF4"><img src="assets/m2lab-studio-demo.png" width="560" alt="Watch the M2Lab Studio demo (5 minutes, with captions, on YouTube)"></a>
 
 **[Try it live at m2lab.io/studio](https://www.m2lab.io/studio)**: a demo in your browser with sample files, nothing to install.
 
