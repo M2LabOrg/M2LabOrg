@@ -48,6 +48,18 @@ Get new chapters by email at [m2lab.io/books](https://www.m2lab.io/books).
 - **[bspmgp](https://github.com/M2LabOrg/bspmgp)**: R package for Spatial-Block Bagged Predictive Posteriors (SB-BPP), an MCMC-free method for predictive uncertainty in nonstationary, non-Gaussian spatial fields. Base R only. <a href="https://doi.org/10.5281/zenodo.24948044"><img alt="DOI 10.5281/zenodo.24948044" src="https://zenodo.org/badge/DOI/10.5281/zenodo.24948044.svg"></a> <a href="https://www.kaggle.com/code/m2laborg/sb-bpp-prediction-intervals-for-spatial-fields"><img alt="Run it on Kaggle" src="https://img.shields.io/badge/Kaggle-Run%20it%20on%20Kaggle-20BEFF.svg"></a>
 - **[bsp-mgp-paper](https://github.com/M2LabOrg/bsp-mgp-paper)**: paper sources, C++17 simulation engine, analysis scripts and result files for *Spatial-Block Bagged Predictive Posteriors for Non-Gaussian Environmental Fields* (preprint, December 2026: [arXiv:2612.11689](https://arxiv.org/abs/2612.11689)). <a href="https://arxiv.org/abs/2612.11689"><img alt="arXiv 2612.11689" src="https://img.shields.io/badge/arXiv-2612.11689-b31b1b.svg"></a> <a href="https://www.kaggle.com/code/m2laborg/sb-bpp-prediction-intervals-for-spatial-fields"><img alt="Run it on Kaggle" src="https://img.shields.io/badge/Kaggle-Run%20it%20on%20Kaggle-20BEFF.svg"></a>
 
+## 📰 Newsletter: Data by Michel
+
+A monthly newsletter for the curious mind navigating AI and data, written so that anyone can follow it: my own work, plus a few things by others worth your time.
+
+<!-- NEWSLETTER:START (latest issue, updated each month) -->
+<a href="https://databymichel.substack.com/p/honest-uncertainty-trusting-ai-and"><img src="assets/newsletter-latest.png" width="560" alt="Data by Michel, Issue 2: Honest Uncertainty, Trusting AI, and a New Home for M2Lab"></a>
+
+**Latest issue:** [Honest Uncertainty, Trusting AI, and a New Home for M2Lab | Issue 2](https://databymichel.substack.com/p/honest-uncertainty-trusting-ai-and) (26 December 2026)
+<!-- NEWSLETTER:END -->
+
+Read all issues and subscribe at [databymichel.substack.com](https://databymichel.substack.com).
+
 ## What I work on
 
 - **Statistics:** Bayesian and frequentist modelling, uncertainty quantification, probabilistic forecasting
